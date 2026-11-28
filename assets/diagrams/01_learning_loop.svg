@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 660" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">
+  <defs>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="5" flood-color="#1f2a37" flood-opacity="0.10"/>
+    </filter>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="660" fill="#ffffff"/>
+  <text x="60" y="56" fill="#0e766e" font-size="14" font-weight="700" letter-spacing="2.5">FIGURE 1 — THE LEARNING LOOP</text>
+  <text x="60" y="90" fill="#1f2a37" font-size="25" font-weight="700">What you show decides what you learn</text>
+
+  <!-- arcs (clockwise) -->
+  <g fill="none" stroke="#94a3b8" stroke-width="2.4">
+    <path d="M663 250 A 175 175 0 0 1 735 430" marker-end="url(#ar)"/>
+    <path d="M735 470 A 175 175 0 0 1 657 548" marker-end="url(#ar)"/>
+    <path d="M463 560 A 175 175 0 0 1 385 470" marker-end="url(#ar)"/>
+    <path d="M385 430 A 175 175 0 0 1 457 252" marker-end="url(#ar)"/>
+  </g>
+
+  <!-- center -->
+  <text x="560" y="398" text-anchor="middle" fill="#6b7280" font-size="15">and what you learn</text>
+  <text x="560" y="420" text-anchor="middle" fill="#6b7280" font-size="15">decides what you show next</text>
+
+  <!-- nodes -->
+  <g>
+    <rect x="455" y="200" width="210" height="88" rx="14" fill="#eef2f8" stroke="#2b4a7a" stroke-width="2" filter="url(#sh)"/>
+    <text x="560" y="238" text-anchor="middle" fill="#2b4a7a" font-size="20" font-weight="700">SHOW</text>
+    <text x="560" y="262" text-anchor="middle" fill="#6b7280" font-size="13">rank a rail, pick an offer</text>
+  </g>
+  <g>
+    <rect x="700" y="316" width="210" height="88" rx="14" fill="#e7f3f1" stroke="#0e766e" stroke-width="2" filter="url(#sh)"/>
+    <text x="805" y="354" text-anchor="middle" fill="#0e766e" font-size="20" font-weight="700">REACT</text>
+    <text x="805" y="378" text-anchor="middle" fill="#6b7280" font-size="13">click · cart · buy</text>
+  </g>
+  <g>
+    <rect x="455" y="520" width="210" height="88" rx="14" fill="#f9f1e8" stroke="#c6762e" stroke-width="2" filter="url(#sh)"/>
+    <text x="560" y="558" text-anchor="middle" fill="#c6762e" font-size="20" font-weight="700">LEARN</text>
+    <text x="560" y="582" text-anchor="middle" fill="#6b7280" font-size="13">fold events, fit, update</text>
+  </g>
+  <g>
+    <rect x="210" y="316" width="210" height="88" rx="14" fill="#f1ecf4" stroke="#6d4c7d" stroke-width="2" filter="url(#sh)"/>
+    <text x="315" y="354" text-anchor="middle" fill="#6d4c7d" font-size="20" font-weight="700">DECIDE</text>
+    <text x="315" y="378" text-anchor="middle" fill="#6b7280" font-size="13">next rail, next offer</text>
+  </g>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 660" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">
+  <defs>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="5" flood-color="#1f2a37" flood-opacity="0.10"/>
+    </filter>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#9aa3af"/>
+    </marker>
+    <marker id="at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0e766e"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="660" fill="#ffffff"/>
+  <text x="60" y="56" fill="#0e766e" font-size="14" font-weight="700" letter-spacing="2.5">FIGURE — OLD LOOP vs NEW LOOP</text>
+  <text x="60" y="90" fill="#1f2a37" font-size="25" font-weight="700">Two ways to serve a recommendation</text>
+
+  <text x="300" y="152" text-anchor="middle" fill="#6b7280" font-size="19" font-weight="700">Nightly batch</text>
+  <text x="820" y="152" text-anchor="middle" fill="#0e766e" font-size="19" font-weight="700">Session + online</text>
+
+  <!-- old column -->
+  <g>
+    <rect x="130" y="176" width="340" height="62" rx="12" fill="#f3f4f6" stroke="#9aa3af" stroke-width="1.8" filter="url(#sh)"/>
+    <rect x="130" y="276" width="340" height="62" rx="12" fill="#f3f4f6" stroke="#9aa3af" stroke-width="1.8" filter="url(#sh)"/>
+    <rect x="130" y="376" width="340" height="62" rx="12" fill="#f3f4f6" stroke="#9aa3af" stroke-width="1.8" filter="url(#sh)"/>
+    <rect x="130" y="476" width="340" height="62" rx="12" fill="#f3f4f6" stroke="#9aa3af" stroke-width="1.8" filter="url(#sh)"/>
+  </g>
+  <g text-anchor="middle" fill="#374151" font-size="15.5">
+    <text x="300" y="213">Warehouse dump overnight</text>
+    <text x="300" y="313">Recompute for everyone</text>
+    <text x="300" y="413">Precomputed table</text>
+    <text x="300" y="513">Serve it all day</text>
+  </g>
+  <g fill="none" stroke="#9aa3af" stroke-width="2.2">
+    <path d="M300 238 V 270" marker-end="url(#ag)"/>
+    <path d="M300 338 V 370" marker-end="url(#ag)"/>
+    <path d="M300 438 V 470" marker-end="url(#ag)"/>
+  </g>
+  <text x="300" y="574" text-anchor="middle" fill="#6b7280" font-size="13.5" font-style="italic">simple, cheap — but stale</text>
+
+  <!-- new column -->
+  <g>
+    <rect x="650" y="176" width="340" height="62" rx="12" fill="#eefaf7" stroke="#0e766e" stroke-width="1.8" filter="url(#sh)"/>
+    <rect x="650" y="276" width="340" height="62" rx="12" fill="#eefaf7" stroke="#0e766e" stroke-width="1.8" filter="url(#sh)"/>
+    <rect x="650" y="376" width="340" height="62" rx="12" fill="#eefaf7" stroke="#0e766e" stroke-width="1.8" filter="url(#sh)"/>
+    <rect x="650" y="476" width="340" height="62" rx="12" fill="#eefaf7" stroke="#0e766e" stroke-width="1.8" filter="url(#sh)"/>
+  </g>
+  <g text-anchor="middle" fill="#374151" font-size="15.5">
+    <text x="820" y="213">Event at request time</text>
+    <text x="820" y="313">Incremental feature fold</text>
+    <text x="820" y="413">Score live + update</text>
+    <text x="820" y="513">Rail reflects this session</text>
+  </g>
+  <g fill="none" stroke="#0e766e" stroke-width="2.2">
+    <path d="M820 238 V 270" marker-end="url(#at)"/>
+    <path d="M820 338 V 370" marker-end="url(#at)"/>
+    <path d="M820 438 V 470" marker-end="url(#at)"/>
+  </g>
+  <text x="820" y="574" text-anchor="middle" fill="#6b7280" font-size="13.5" font-style="italic">fresh — but leakage &amp; feedback to manage</text>
+</svg>

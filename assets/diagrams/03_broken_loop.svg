@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 660" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">
+  <defs>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="5" flood-color="#1f2a37" flood-opacity="0.10"/>
+    </filter>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#64748b"/>
+    </marker>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b4452e"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="660" fill="#ffffff"/>
+  <text x="60" y="56" fill="#0e766e" font-size="14" font-weight="700" letter-spacing="2.5">FIGURE 3 — WHY THE LOOP BREAKS</text>
+  <text x="60" y="90" fill="#1f2a37" font-size="25" font-weight="700">A policy learns only from its own choices</text>
+
+  <!-- cycle arrows -->
+  <g fill="none" stroke="#94a3b8" stroke-width="2.4">
+    <path d="M660 250 C 760 290, 800 340, 800 388" marker-end="url(#ar)"/>
+    <path d="M740 470 C 620 520, 500 520, 380 470" marker-end="url(#ar)"/>
+    <path d="M320 388 C 320 340, 360 290, 460 250" marker-end="url(#ar)"/>
+  </g>
+
+  <!-- nodes -->
+  <g>
+    <rect x="430" y="180" width="260" height="92" rx="14" fill="#f9f1e8" stroke="#c6762e" stroke-width="2" filter="url(#sh)"/>
+    <text x="560" y="218" text-anchor="middle" fill="#c6762e" font-size="18" font-weight="700">Policy shows popular items</text>
+    <text x="560" y="244" text-anchor="middle" fill="#6b7280" font-size="13">the tail is rarely shown</text>
+  </g>
+  <g>
+    <rect x="690" y="392" width="260" height="92" rx="14" fill="#eef3fa" stroke="#3b6fb0" stroke-width="2" filter="url(#sh)"/>
+    <text x="820" y="430" text-anchor="middle" fill="#3b6fb0" font-size="18" font-weight="700">Log fills with those outcomes</text>
+    <text x="820" y="456" text-anchor="middle" fill="#6b7280" font-size="13">only popular items have evidence</text>
+  </g>
+  <g>
+    <rect x="170" y="392" width="260" height="92" rx="14" fill="#eef2f8" stroke="#2b4a7a" stroke-width="2" filter="url(#sh)"/>
+    <text x="300" y="430" text-anchor="middle" fill="#2b4a7a" font-size="18" font-weight="700">Model: "popular = clicks"</text>
+    <text x="300" y="456" text-anchor="middle" fill="#6b7280" font-size="13">confident, and biased</text>
+  </g>
+
+  <!-- side note -->
+  <g>
+    <rect x="360" y="545" width="400" height="66" rx="12" fill="#fbeeeb" stroke="#b4452e" stroke-width="1.8" filter="url(#sh)"/>
+    <text x="560" y="585" text-anchor="middle" fill="#b4452e" font-size="15" font-weight="600">the tail is never shown, so it looks worthless</text>
+  </g>
+  <path d="M820 486 C 800 520, 720 536, 660 545" fill="none" stroke="#b4452e" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+</svg>
